@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrchestratorService", "OrchestratorService\OrchestratorService.csproj", "{A0645CC8-BD0F-4A57-98DF-D04B3ACEAA36}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrchestratorService.Tests", "OrchestratorService.Tests\OrchestratorService.Tests.csproj", "{16F46A49-5285-44E0-9460-14EC578A19CD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A0645CC8-BD0F-4A57-98DF-D04B3ACEAA36}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A0645CC8-BD0F-4A57-98DF-D04B3ACEAA36}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A0645CC8-BD0F-4A57-98DF-D04B3ACEAA36}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A0645CC8-BD0F-4A57-98DF-D04B3ACEAA36}.Release|Any CPU.Build.0 = Release|Any CPU
+		{16F46A49-5285-44E0-9460-14EC578A19CD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{16F46A49-5285-44E0-9460-14EC578A19CD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{16F46A49-5285-44E0-9460-14EC578A19CD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{16F46A49-5285-44E0-9460-14EC578A19CD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
